@@ -46,7 +46,7 @@ Notes below are meant to explain what we would like to solve, why and how.
 
 The following pictures (made with [Visual Paradigm](https://www.visual-paradigm.com/download/community.jsp)) outlines the new proposed high-level design of the JEMMA Gateway. 
 
-![JEMMA-2.x-overall.svg](/ismb/jemma-2.x/wikis/img/JEMMA-2.x-overall.svg)
+![JEMMA-2.x-overall.svg](https://raw.githubusercontent.com/wiki/ismb/jemma-2.x/img/JEMMA-2.x-overall.svg)
 
 The **zigbee-osgi-driver** is an OSGi bundle which handles all the ZigBee-dependant features. It can be accessed by other OSGi components by means of the Device Abstract Layer (**DAL**) specifications.
 
@@ -63,7 +63,7 @@ Third-party applications will use JEMMA DAL API locally (if they are hosted as l
 
 The following picture provides a internal details of **zigbee-osgi-driver**. The internal architecture has been re-design to simplify upstream dependency from the [tlaukkan/zigbee4java](https://github.com/tlaukkan/zigbee4java) project.
 
-![JEMMA-2.x-zigbee-osgi-driver.svg](/ismb/jemma-2.x/wikis/img/JEMMA-2.x-zigbee-osgi-driver.svg)
+![JEMMA-2.x-zigbee-osgi-driver.svg](https://raw.githubusercontent.com/wiki/ismb/jemma-2.x/img/JEMMA-2.x-zigbee-osgi-driver.svg)
 
 **zigbee-osgi-driver-implementation** (likely this will be a Java package) includes most of the implementation exposing the DAL API. It will have visibility on all required classes and interfaces imported from the [tlaukkan/zigbee4java](https://github.com/tlaukkan/zigbee4java) project, including **zigbee-dongle-kw2x**. 
 
