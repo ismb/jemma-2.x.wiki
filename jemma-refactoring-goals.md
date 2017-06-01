@@ -77,6 +77,3 @@ This component will be contributed to the zigbee4java project (or a dedicated fo
 Since **zigbee-osgi-driver** overall need to be compliant with OSGi-based services including Serial Device Service and USB Information Device Service, a dedicated internal component (i.e. the **zigbee-serial-osgi** class) will act as wrapper providing serial port communication for different dongles. This will play the same role played by *zigbee-serial-android* for Android implementations, but for OSGi.
 
 
-
-
-
